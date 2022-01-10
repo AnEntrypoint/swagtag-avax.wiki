@@ -1,5 +1,4 @@
-`ｐｒｏｊｅｃｔ　🪄`
-The goal of this project is to give everybody instant access to DNS services while eliminating as much dependence on existing infrastructure as possible.
+`ｐｒｏｊｅｃｔ　🪄`: The goal is to give everybody instant access to DNS services while eliminating as much dependence on existing infrastructure as possible.
 
 # What is a SwagTag?
 
