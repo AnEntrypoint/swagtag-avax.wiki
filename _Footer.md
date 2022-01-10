@@ -1,0 +1,1 @@
+[ｊｏｉｎ　ｕｓ](https://dsc.gg/entrypoint)
