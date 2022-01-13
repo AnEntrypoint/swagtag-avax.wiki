@@ -40,7 +40,7 @@ The first thing you probably want to do is point a swagtag to your server, to ma
 
 If you're using the server for experimentation, you can set up a development environment to play in, its recommended to close this before permanently hosting production services, but its a nice way to get the show on the road!
 
-You can get your server running software easily by first setting up docker and acme-companion, this will set up an http host on your machine that can automatically resolve multiple domains, and do your SSL.
+You can get your server running software easily by first setting up docker and acme-companion, this will set up an http host on your machine that can automatically resolve multiple swagtags, and do your SSL.
 
 ```
 sudo apt update
@@ -48,7 +48,7 @@ sudo apt install docker.io -y
 
 sudo docker run -d --name nginx-proxy -p 80:80 -p 443:443 -v certs:/etc/nginx/certs -v vhost:/etc/nginx/vhost.d -v html:/usr/share/nginx/html -v /var/run/docker.sock:/tmp/docker.sock:ro --restart unless-stopped nginxproxy/nginx-proxy
 
-sudo docker run -d --name nginx-proxy-acme --volumes-from nginx-proxy --volume /var/run/docker.sock:/var/run/docker.sock:ro --volume acme:/etc/acme.sh --env "DEFAULT_EMAIL=mail@yourdomain.tld" --restart unless-stopped nginxproxy/acme-companion
+sudo docker run -d --name nginx-proxy-acme --volumes-from nginx-proxy --volume /var/run/docker.sock:/var/run/docker.sock:ro --volume acme:/etc/acme.sh --env "DEFAULT_EMAIL=mail@youremail.com" --restart unless-stopped nginxproxy/acme-companion
 ```
 
 Once it is set up you can add any software by putting it in docker containers, your server can host many swagtags!
@@ -67,4 +67,4 @@ sh start.sh myname loginpassword sudopassword
 
 Your servers workspace will be located in your home directory e.g. /home/ubuntu/myname/config
 
-Once run, the above command should resolve myname via letsencrypt and set up vscode for you to log in to, you can visit it by visiting your domain! 😎
+Once run, the above command should resolve myname via letsencrypt and set up vscode for you to log in to, you can visit it by visiting your swagtag! 😎
