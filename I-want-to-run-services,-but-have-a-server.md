@@ -42,6 +42,7 @@ If you're using the server for experimentation, you can set up a development env
 
 You can get your server running software easily by first setting up docker and acme-companion, this will set up an http host on your machine that can automatically resolve multiple swagtags, and do your SSL.
 
+* BEFORE RUNNING THIS LINE, REPLACE mail@youremail.com with your email address for letsencrypt to read
 ```
 sudo apt update
 sudo apt install docker.io -y
