@@ -11,4 +11,4 @@ these SwagTag names can:
  - tunnel introspectively behind firewalls
 
 When you register a swagtag e.g. ```myname```, you will immediately have a subdomain called myname on all available swagtag domains
- e.g. ```myname.pointofentry.ga``` will resolve to your server.
+ e.g. ```myname.avax.ga``` will resolve to your server.
