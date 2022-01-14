@@ -3,8 +3,11 @@ if you rely on github pages for your hosting ( a default mechanism of ethereum-b
 you can set the cname of your entry to your username or organisation name, and the 4 ip addresses to this
 
 185.199.108.153
+
 185.199.109.153
+
 185.199.110.153
+
 185.199.111.153
 
 that's it! set your custom domain on github
