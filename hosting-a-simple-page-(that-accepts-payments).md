@@ -13,7 +13,7 @@ once you've edited your site click view code to see the code
 ## go to settings
 click pages 
 
-## return to swagtag website https://www.avax.ga/dashboard.html/#nft https://www.fuji.avax.ga/dashboard.html/#nft)
+go to swagtag website https://www.avax.ga/dashboard.html/#nft https://www.fuji.avax.ga/dashboard.html/#nft)
 
 edit your swagtag fill in name fill in description fill in image fill in social links
 
