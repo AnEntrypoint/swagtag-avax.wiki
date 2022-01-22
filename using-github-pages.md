@@ -1,20 +1,42 @@
-if you rely on github pages for your hosting ( a default mechanism of ethereum-boilerplate )
+* visit www.avax.ga or www.fuji.avax.ga
+* register a swagtag
 
-you can set the cname of your entry to your username or organisation name, and the 4 ip addresses to this
+fork https://github.com/ethereum-boilerplate/ethereum-boilerplate.git
 
-185.199.108.153
+* clone out your forked repository
 
-185.199.109.153
+git clone https://github.com/example/ethereum-boilerplate.git
 
-185.199.110.153
+* replace example with your username
+cd ethereum-boilerplate
 
-185.199.111.153
+* edit package.json
 
-that's it! set your custom domain on github
+change "name" to your project nam
+change "build" under scripts:
+    "build": "react-scripts build && echo example.avax.ga > ./build/CNAME",
 
-follow the instructions here to set your subdomain
+replacing example with your swagtag name
 
-https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site#configuring-a-subdomain
+* return to swagtag website 
+https://www.avax.ga/dashboard.html/#nft
+https://www.fuji.avax.ga/dashboard.html/#nft)
 
-if gh-pages keeps overwriting your domain config, 
-add a file called CNAME in your build directory after every build with your username or organisation name
+
+* edit your swagtag
+fill in name
+fill in description
+fill in image
+fill in social links
+
+select cname
+
+cname is example.github.io (replace example with your github username or organisation name)
+
+ip1 is 185.199.108.153
+ip2 is 185.199.109.153
+ip3 is 185.199.110.153
+ip4 is 185.199.111.153
+
+run yarn build
+run yarn deploypage
