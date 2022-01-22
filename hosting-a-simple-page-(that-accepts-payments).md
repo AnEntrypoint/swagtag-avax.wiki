@@ -1,19 +1,19 @@
-# visit www.avax.ga or www.fuji.avax.ga
-# register a swagtag
+visit www.avax.ga or www.fuji.avax.ga
+register a swagtag
 
-# at github.com
+go to github.com
 create a new repository
 create a file called index.html
 insert the html contents of your website
 
-# if you need html:
+## if you need html:
 head on over to https://destack-page.vercel.app/
 once you've edited your site click view code to see the code
 
-# go to settings
+## go to settings
 click pages 
 
-# return to swagtag website https://www.avax.ga/dashboard.html/#nft https://www.fuji.avax.ga/dashboard.html/#nft)
+## return to swagtag website https://www.avax.ga/dashboard.html/#nft https://www.fuji.avax.ga/dashboard.html/#nft)
 
 edit your swagtag fill in name fill in description fill in image fill in social links
 
