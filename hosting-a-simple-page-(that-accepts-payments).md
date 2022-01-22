@@ -40,5 +40,5 @@ https://www.fuji.avax.ga/dashboard.html#/pay/1000000000000000000/lanmower/I%20lo
 
 to embed it into your webpage, put it in an iframe like this: 
 
-<iframe src="https://www.fuji.avax.ga/dashboard.html#/pay/10000000000000000/lanmower/I%20love%20you%20and%20would%20like%20to%20give%20you%20some%20avax!/giftnumber1" width="600" height="345" frameborder="0" scrolling="no"></iframe>
+```<iframe src="https://www.fuji.avax.ga/dashboard.html#/pay/10000000000000000/lanmower/I%20love%20you%20and%20would%20like%20to%20give%20you%20some%20avax!/giftnumber1" width="600" height="345" frameborder="0" scrolling="no"></iframe>```
 
