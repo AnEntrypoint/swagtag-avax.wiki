@@ -9,6 +9,8 @@ these SwagTag names can:
  - ddns using the CLI client
  - handle CNAME services like google sites and google pages
  - tunnel introspectively behind firewalls
+ - receive payments on behalf of its owner
+ - store links to social networks and other metadata
 
 When you register a swagtag e.g. ```myname```, you will immediately have a subdomain called myname on all available swagtag domains
  e.g. ```myname.avax.ga``` will resolve to your server.
