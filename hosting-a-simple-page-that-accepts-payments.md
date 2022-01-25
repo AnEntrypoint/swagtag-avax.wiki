@@ -15,7 +15,7 @@ click pages
 
 go to swagtag website
 mainnet: https://www.avax.ga/dashboard.html
-testnet: https://www.fuji.avax.ga/dashboard.html
+testnet: https://www.fujiavax.ga/dashboard.html
 
 edit your swagtag fill in name fill in description fill in image fill in social links
 
