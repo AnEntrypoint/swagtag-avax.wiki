@@ -1,22 +1,4 @@
-visit www.avax.ga or www.fuji.avax.ga
-register a swagtag
-
-## if you need html:
-head on over to https://destack-page.vercel.app/
-once you've edited your site click view code to see the code
-
-go to swagtag website
-mainnet: https://www.avax.ga/dashboard.html
-testnet: https://www.fujiavax.ga/dashboard.html
-
-edit your swagtag
-fill in name, description, image and social links
-
-select ns
-
-ns01.epizy.com
-
-You can add payments either by link or embed, the format is:
+# You can add payments either by link or embed, the format is:
 
 # testnet:
 https://www.fujiavax.ga/dashboard.html#/pay/<price in avax times 1000000000000000000>/<your swagtag>/<message to display>/<memo for payment>
