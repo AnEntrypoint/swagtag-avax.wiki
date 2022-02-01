@@ -2,7 +2,7 @@
 
 # What is a swagtag ?
 
-swagtag is an ecosystem of dapps, you can list your dapps publically, and also get domains for them
+swagtag is an ecosystem of dapps, you can list your dapps publicly, and also get domains for them
 
 a swagtag is a domain that uses decentralized, traditional as well as distributed networks together to provide public name services that are easy to use, useful, and more cost-effective than traditional alternatives.
 
